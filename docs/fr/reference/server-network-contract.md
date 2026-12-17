@@ -71,7 +71,8 @@ même enveloppe :
   payload.
 - Les opcodes sont des valeurs u16 issues du registre partagé des messages.
 - La boucle d'événements de jeu rejette les trames dont la longueur déclarée
-  dépasse 256 Kio.
+  dépasse 256 Kio, et le répartiteur de protocole applique une borne de 64 Kio
+  (`65536` octets) par requête de jeu.
 - Les opcodes inconnus reçus sur le socket de jeu sont journalisés puis
   ignorés sans fermer la connexion.
 
@@ -94,8 +95,8 @@ même enveloppe :
 | 9 | time sync | C<->S | Écho des millis client sur 8 octets, retour millis serveur |
 | 10 / 11 | login requête/réponse | C<->S | Identifiants entrants, JWT sortant |
 | 20 | character create | C->S | Nom, race, classe de départ |
-| 22 / 23 | character select/list | C->S | Sélection par identifiant base ; résumés bornés |
-| 30 | position update | C->S | 12 octets : trois coordonnées float32 |
+| 22 / 23 | character select/list | C->S | Sélection par identifiant base (statut de refus `2` = conflit de révision, `3` = tête externe / revue opérateur) ; résumés bornés |
+| 30 / 31 | position update / movement request | C->S | 12 octets (trois coordonnées float32) / entrée de déplacement validée |
 | 80 | entity update | S->C | Lot de réplication delta |
 | 205-208 | realm list/select | C<->S | Découverte de shard et cible de handoff |
 | 253 / 254 | heartbeat | C<->S | Keepalive avec heure serveur et intervalle de tick |

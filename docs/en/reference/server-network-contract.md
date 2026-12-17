@@ -62,7 +62,9 @@ All integers are big-endian. Every message uses the same envelope:
 
 - `total_length` counts everything after itself: 2 opcode bytes plus payload.
 - Opcodes are u16 values from the shared message registry.
-- The game event loop rejects frames whose declared length exceeds 256 KiB.
+- The game event loop rejects frames whose declared length exceeds 256 KiB, and
+  the protocol dispatcher enforces a 64 KiB (`65536`-byte) payload cap per
+  game request.
 - Unknown opcodes received on the game socket are logged and ignored without
   closing the connection.
 
@@ -84,8 +86,8 @@ All integers are big-endian. Every message uses the same envelope:
 | 9 | time sync | C<->S | Echo 8-byte client millis, return server millis |
 | 10 / 11 | login request/response | C<->S | Credentials in, JWT out |
 | 20 | character create | C->S | Name, race, starter class |
-| 22 / 23 | character select/list | C->S | Select by database id; bounded summaries out |
-| 30 | position update | C->S | 12 bytes: three float32 coordinates |
+| 22 / 23 | character select/list | C->S | Select by database id (refusal status `2` = revision conflict, `3` = external head / operator review); bounded summaries out |
+| 30 / 31 | position update / movement request | C->S | 12 bytes (three float32 coordinates) / validated movement input |
 | 80 | entity update | S->C | Delta replication batch |
 | 205-208 | realm list/select | C<->S | Shard discovery and handoff target |
 | 253 / 254 | heartbeat | C<->S | Keepalive with server time and tick interval |
