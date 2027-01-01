@@ -16,13 +16,9 @@
 >
 > Our objective is to give independent creators genuine ownership of their work, reduce unnecessary technical and commercial barriers, and avoid locking projects into a single provider, platform, or proprietary ecosystem.
 >
-> When paid services, licenses, subscriptions, or usage tiers are introduced, their purpose is not to place artificial restrictions on creators. They exist to help maintain engineering quality, documentation, security, testing, support, research and development, and the acquisition of hardware required to evaluate new architectures and deployment methods under real conditions.
+> Ultimate Odycer is changing its business model. The server and covered add-ons will be free to use, with no commercial cap on concurrent players. You host your game on your own infrastructure. For each game, a 5% royalty will apply only to the portion of its lifetime gross revenue above USD 1 million. Existing rights will be preserved. Free does not mean open source. Final terms and availability of the applicable release will be announced separately.
 >
-> This includes pricing associated with server capacity and concurrent-user limits, commonly referred to as CCU. We aim to keep these prices accessible, particularly for independent developers and small communities. In many cases, they remain significantly below the full economic cost of the engineering time, infrastructure, experimentation, equipment, and long-term development already invested in the project.
->
-> These contributions therefore help sustain the project rather than fully compensate for everything behind it. Whenever possible, revenue is reinvested into improving the technology, validating new solutions, maintaining compatibility, strengthening reliability, and making more capabilities available to the wider community.
->
-> We believe openness and sustainability should reinforce one another. Open-source foundations allow creators to understand, adapt, preserve, and extend their worlds. A measured commercial layer allows the project to continue evolving without abandoning the independence and accessibility that define its original purpose.
+> Actual capacity still depends on the game, hardware, database and network. Revenue helps fund maintenance, testing and documentation. Previously distributed components retain their own licences. Store assets have separate terms.
 
 ## A Foundation for Many Worlds
 
