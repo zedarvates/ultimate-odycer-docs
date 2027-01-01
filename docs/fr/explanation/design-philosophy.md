@@ -16,13 +16,9 @@
 >
 > Notre objectif est de donner aux créateurs indépendants une véritable propriété de leur travail, de réduire les barrières techniques et commerciales inutiles et d'éviter d'enfermer les projets dans un fournisseur, une plateforme ou un écosystème propriétaire unique.
 >
-> Lorsque des services payants, licences, abonnements ou paliers d'utilisation sont introduits, leur but n'est pas de placer des restrictions artificielles sur les créateurs. Ils existent pour aider à maintenir la qualité d'ingénierie, la documentation, la sécurité, les tests, le support, la recherche et développement, ainsi que l'acquisition du matériel nécessaire pour évaluer de nouvelles architectures et méthodes de déploiement dans des conditions réelles.
+> Ultimate Odycer change de modèle économique. Le serveur et ses add-ons couverts seront accessibles gratuitement, sans plafond commercial de joueurs simultanés. Vous hébergez votre jeu sur votre infrastructure. Pour chaque jeu, une redevance de 5 % s’appliquera uniquement à la part de son chiffre d’affaires brut cumulé dépassant 1 million USD. Les droits déjà accordés restent préservés. Gratuit ne signifie pas open source. Les conditions définitives et la disponibilité de la version concernée seront annoncées séparément.
 >
-> Cela inclut les tarifs liés à la capacité serveur et aux limites d'utilisateurs simultanés, communément appelées CCU. Nous visons à garder ces prix accessibles, en particulier pour les développeurs indépendants et les petites communautés. Dans de nombreux cas, ils restent nettement inférieurs au coût économique complet du temps d'ingénierie, de l'infrastructure, de l'expérimentation, de l'équipement et du développement à long terme déjà investis dans le projet.
->
-> Ces contributions aident donc à soutenir le projet plutôt qu'à compenser entièrement tout ce qui se trouve derrière. Chaque fois que possible, les revenus sont réinvestis pour améliorer la technologie, valider de nouvelles solutions, maintenir la compatibilité, renforcer la fiabilité et rendre davantage de capacités disponibles pour la communauté au sens large.
->
-> Nous croyons que l'ouverture et la durabilité doivent se renforcer mutuellement. Des fondations open source permettent aux créateurs de comprendre, d'adapter, de préserver et d'étendre leurs mondes. Une couche commerciale mesurée permet au projet de continuer à évoluer sans abandonner l'indépendance et l'accessibilité qui définissent sa vocation première.
+> La capacité réelle reste liée au jeu, au matériel, à la base de données et au réseau. Les revenus contribuent à la maintenance, aux essais et à la documentation. Chaque composant déjà distribué conserve sa licence. Les ressources de la boutique ont leurs propres conditions.
 
 ## Une fondation pour de nombreux mondes
 
